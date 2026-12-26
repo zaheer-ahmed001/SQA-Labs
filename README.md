@@ -4,9 +4,11 @@ Selenium WebDriver scripts in Python, written for the Software Quality Engineeri
 
 | | |
 | --- | --- |
+| **Course** | Software Quality Engineering |
 | **Student** | Zaheer Ahmed Khan |
 | **Registration No.** | CSC-23F-005 |
-| **Program** | BSCS, 7th Semester, Section CS7A |
+| **Program** | BSCS, 7th Semester |
+| **Section** | CS7A |
 | **Lab Instructor** | Hassan Raza |
 
 ## Contents
